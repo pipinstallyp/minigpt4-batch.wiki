@@ -16,6 +16,12 @@ pip install -q salesforce-lavis
 pip install -q accelerate
 pip install -q git+https://github.com/huggingface/transformers.git -U
 
+
+```
+PyTorch Version:  2.0.1
+Torchvision Version:  0.15.2
+```
+
 Create venv script from: https://github.com/bmaltais/kohya_ss/blob/master/setup.bat
 
 Then test it on my windows machine. Make it work, and keep doing changes in the repo till it does.
